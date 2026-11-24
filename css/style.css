@@ -1,0 +1,5 @@
+/* Custom colors and spacing on top of Bootstrap */
+body { background: #f5f3ee; }
+.hero { background: #1f3a5f; color: #fff; padding: 4rem 0; }
+.card { border: 0; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+footer { padding: 2rem 0; text-align: center; color: #666; }
