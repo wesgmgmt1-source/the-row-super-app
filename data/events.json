@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Rush Kickoff", "date": "2026-12-01", "type": "Social" },
+  { "id": 2, "title": "Campus Cleanup", "date": "2026-12-05", "type": "Service" },
+  { "id": 3, "title": "Charity Cookout", "date": "2026-12-10", "type": "Philanthropy" },
+  { "id": 4, "title": "Mixer Night", "date": "2026-12-12", "type": "Social" }
+]
