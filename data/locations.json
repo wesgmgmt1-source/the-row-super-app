@@ -1,0 +1,6 @@
+[
+  { "name": "Campus Green", "lat": 32.3224, "lng": -90.1781, "note": "Meetup spot for Campus Cleanup and Rush Kickoff" },
+  { "name": "Student Center", "lat": 32.3214, "lng": -90.1771, "note": "Mixers, chapter meetings, and the Charity Cookout lawn" },
+  { "name": "Intramural Fields", "lat": 32.3237, "lng": -90.1762, "note": "Greek Week Field Day" },
+  { "name": "Community Food Bank", "lat": 32.3165, "lng": -90.1858, "note": "Partner site for Food Bank shifts (carpool from campus)" }
+]

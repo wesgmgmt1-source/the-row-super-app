@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Service - The Row</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -29,16 +30,30 @@
 
   <main class="container my-5">
     <h1>Community Service</h1>
-    <p>Track service hours and find opportunities. (Hour tracking and a map are coming in the final version.)</p>
-    <div class="card p-4">
-      <h5>Next service project</h5>
-      <p>Campus Cleanup - placeholder details.</p>
-      <button id="signup-btn" class="btn btn-primary">Sign up</button>
-      <p id="signup-msg" class="mt-3 mb-0"></p>
+    <p>Find where service happens, sign up for the next project, and log your hours.</p>
+
+    <div class="row g-4">
+      <section class="col-lg-7" aria-labelledby="map-heading">
+        <h2 id="map-heading" class="h4">Service Locations</h2>
+        <div id="map" class="rounded shadow-sm" role="region" aria-label="Map of service locations"></div>
+        <ul id="location-list" class="list-group mt-3"></ul>
+      </section>
+
+      <section class="col-lg-5" aria-labelledby="next-heading">
+        <div class="card p-4">
+          <h2 id="next-heading" class="h4">Next Service Project</h2>
+          <p class="mb-1"><strong>Campus Cleanup</strong></p>
+          <p>Sat, Jan 30 · 9:00 AM · Campus Green. Gloves and bags provided.</p>
+          <button id="signup-btn" class="btn btn-primary" aria-pressed="false">Sign up</button>
+          <p id="signup-msg" class="mt-3 mb-0" aria-live="polite"></p>
+        </div>
+      </section>
     </div>
   </main>
   <footer>The Row - MVP</footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/map.js"></script>
 </body>
 </html>

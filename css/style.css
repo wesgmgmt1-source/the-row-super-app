@@ -10,3 +10,6 @@ footer { padding: 2rem 0; text-align: center; color: #666; }
 
 /* Chapter crest images */
 .chapter-crest { width: 96px; height: 96px; }
+
+/* Leaflet needs a set height to show up */
+#map { height: 380px; width: 100%; }

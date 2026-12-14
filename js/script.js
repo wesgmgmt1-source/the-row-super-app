@@ -159,11 +159,22 @@ async function loadEvents() {
   });
 }
 
-// Service page sign-up button
+// Service page sign-up button (remembers the sign-up in localStorage)
 const signup = document.querySelector("#signup-btn");
 if (signup) {
+  const msg = document.querySelector("#signup-msg");
+  const showSignup = on => {
+    signup.textContent = on ? "Cancel sign-up" : "Sign up";
+    signup.classList.toggle("btn-outline-primary", on);
+    signup.classList.toggle("btn-primary", !on);
+    signup.setAttribute("aria-pressed", on);
+    msg.textContent = on ? "You're signed up for Campus Cleanup. See you there!" : "";
+  };
+  showSignup(localStorage.getItem("cleanupSignup") === "yes");
   signup.addEventListener("click", () => {
-    document.querySelector("#signup-msg").textContent = "Thanks! Sign-ups are coming soon.";
+    const on = localStorage.getItem("cleanupSignup") !== "yes";
+    localStorage.setItem("cleanupSignup", on ? "yes" : "no");
+    showSignup(on);
   });
 }
 
