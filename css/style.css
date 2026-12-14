@@ -13,3 +13,6 @@ footer { padding: 2rem 0; text-align: center; color: #666; }
 
 /* Leaflet needs a set height to show up */
 #map { height: 380px; width: 100%; }
+
+/* Chart.js fills its parent, so the parent sets the height */
+.chart-box { position: relative; height: 280px; }

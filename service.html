@@ -49,11 +49,45 @@
         </div>
       </section>
     </div>
+    <section class="mt-5" aria-labelledby="hours-heading">
+      <h2 id="hours-heading" class="h4">My Service Hours</h2>
+      <p>Total logged: <strong><span id="hours-total">0</span> hours</strong> (saved on this device)</p>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <form id="hours-form" class="card p-4" novalidate>
+            <div class="mb-3">
+              <label for="activity" class="form-label">Activity</label>
+              <input id="activity" name="activity" type="text" class="form-control" required>
+              <div class="invalid-feedback">Enter what you did.</div>
+            </div>
+            <div class="mb-3">
+              <label for="date" class="form-label">Date</label>
+              <input id="date" name="date" type="date" class="form-control" required>
+              <div class="invalid-feedback">Pick a date.</div>
+            </div>
+            <div class="mb-3">
+              <label for="hours" class="form-label">Hours</label>
+              <input id="hours" name="hours" type="number" min="0.5" max="24" step="0.5" class="form-control" required>
+              <div class="invalid-feedback">Enter between 0.5 and 24 hours.</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Log hours</button>
+          </form>
+        </div>
+        <div class="col-lg-7">
+          <div class="card p-3">
+            <div class="chart-box"><canvas id="hours-chart" role="img" aria-label="Bar chart of service hours by month"></canvas></div>
+          </div>
+          <ul id="hours-list" class="list-group mt-3"></ul>
+        </div>
+      </div>
+    </section>
   </main>
   <footer>The Row - MVP</footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/script.js"></script>
   <script src="js/map.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/charts.js"></script>
 </body>
 </html>
