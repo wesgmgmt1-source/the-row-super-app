@@ -1,15 +1,37 @@
 // Shared code for every page. Each function checks for its element first, so it only runs on the page that needs it.
 
 // Weather for Jackson, MS (Open-Meteo, no API key needed)
+const WEATHER_WORDS = { 0: "Clear", 1: "Mostly clear", 2: "Partly cloudy", 3: "Cloudy", 45: "Foggy", 48: "Foggy",
+  51: "Drizzle", 53: "Drizzle", 55: "Drizzle", 61: "Rain", 63: "Rain", 65: "Heavy rain",
+  71: "Snow", 73: "Snow", 75: "Heavy snow", 80: "Showers", 81: "Showers", 82: "Heavy showers", 95: "Thunderstorms" };
+
 async function loadWeather() {
   const box = document.querySelector("#weather");
   if (!box) return;
   try {
     const res = await fetch("https://api.open-meteo.com/v1/forecast?latitude=32.30&longitude=-90.18&current_weather=true&temperature_unit=fahrenheit");
     const data = await res.json();
-    box.textContent = Math.round(data.current_weather.temperature) + "°F right now";
+    const w = data.current_weather;
+    box.textContent = `${Math.round(w.temperature)}°F and ${(WEATHER_WORDS[w.weathercode] || "mixed").toLowerCase()} right now`;
   } catch (err) {
     box.textContent = "Weather unavailable.";
+  }
+}
+
+// Home page "Coming Up" list: next 3 events from data/events.json
+async function loadUpcoming() {
+  const list = document.querySelector("#upcoming-events");
+  if (!list) return;
+  try {
+    const res = await fetch("data/events.json");
+    const events = await res.json();
+    const today = new Date().toISOString().slice(0, 10);
+    const next = events.filter(e => e.date >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3);
+    list.innerHTML = next.length
+      ? next.map(e => `<li class="list-group-item"><strong>${e.title}</strong><br><span class="small text-body-secondary">${formatDate(e.date)} · ${e.location}</span></li>`).join("")
+      : "<li class='list-group-item'>No upcoming events.</li>";
+  } catch (err) {
+    list.innerHTML = "<li class='list-group-item'>Events unavailable.</li>";
   }
 }
 
@@ -184,6 +206,7 @@ if (signup) {
 }
 
 loadWeather();
+loadUpcoming();
 loadHolidays();
 loadChapters();
 loadEvents();

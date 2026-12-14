@@ -11,7 +11,7 @@
   <!-- Navigation bar (same on every page) -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand" href="index.html">The Row</a>
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">The Row</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -31,25 +31,32 @@
     <div class="container">
       <h1>The Row</h1>
       <p class="lead">Your Greek life super app: chapters, events, service, and resources in one place.</p>
-      <p id="weather" class="fs-4">Loading weather...</p>
+      <p id="weather" class="fs-4 mb-0" aria-live="polite">Loading weather...</p>
+      <p class="small mb-0">Jackson, MS</p>
     </div>
   </header>
 
   <main class="container my-5">
     <div class="row g-4">
-      <div class="col-md-6">
-        <h2>Upcoming Holidays</h2>
+      <section class="col-lg-4" aria-labelledby="coming-heading">
+        <h2 id="coming-heading">Coming Up</h2>
+        <ul id="upcoming-events" class="list-group"></ul>
+        <a href="events.html" class="btn btn-dark mt-3">All events</a>
+      </section>
+      <section class="col-md-6 col-lg-4" aria-labelledby="holiday-heading">
+        <h2 id="holiday-heading">Upcoming Holidays</h2>
+        <p class="small text-body-secondary">Plan events around days off.</p>
         <ul id="holidays" class="list-group"></ul>
-      </div>
-      <div class="col-md-6">
-        <h2>Explore</h2>
+      </section>
+      <section class="col-md-6 col-lg-4" aria-labelledby="explore-heading">
+        <h2 id="explore-heading">Explore</h2>
         <div class="list-group">
           <a href="chapters.html" class="list-group-item list-group-item-action">Browse chapters</a>
           <a href="events.html" class="list-group-item list-group-item-action">See upcoming events</a>
-          <a href="service.html" class="list-group-item list-group-item-action">Find service hours</a>
+          <a href="service.html" class="list-group-item list-group-item-action">Log service hours</a>
           <a href="resources.html" class="list-group-item list-group-item-action">Get resources</a>
         </div>
-      </div>
+      </section>
     </div>
   </main>
   <footer>The Row - MVP</footer>
