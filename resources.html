@@ -29,12 +29,66 @@
 
   <main class="container my-5">
     <h1>Resources</h1>
-    <p>Helpful links for members. (Placeholder content for the MVP.)</p>
-    <ul class="list-group">
-      <li class="list-group-item">Academic support - placeholder</li>
-      <li class="list-group-item">Risk management guidelines - placeholder</li>
-      <li class="list-group-item">Campus safety contacts - placeholder</li>
-    </ul>
+    <p>Quick links for members, new members, and chapter officers. Click a section to open it.</p>
+
+    <div class="accordion" id="resource-accordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#res-campus" aria-expanded="true" aria-controls="res-campus">Campus Greek Life</button>
+        </h2>
+        <div id="res-campus" class="accordion-collapse collapse show" data-bs-parent="#resource-accordion">
+          <div class="accordion-body">
+            <ul>
+              <li><a href="https://millsaps.edu/campus-life/get-involved/" target="_blank" rel="noopener">Millsaps Get Involved page</a> - every chapter and council on campus</li>
+              <li>Student Life office: <a href="tel:6019741200">601-974-1200</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#res-councils" aria-expanded="false" aria-controls="res-councils">National Councils</button>
+        </h2>
+        <div id="res-councils" class="accordion-collapse collapse" data-bs-parent="#resource-accordion">
+          <div class="accordion-body">
+            <ul>
+              <li><a href="https://nicfraternity.org/" target="_blank" rel="noopener">North American Interfraternity Conference (NIC)</a></li>
+              <li><a href="https://www.npcwomen.org/" target="_blank" rel="noopener">National Panhellenic Conference (NPC)</a></li>
+              <li><a href="https://www.nphchq.com/" target="_blank" rel="noopener">National Pan-Hellenic Council (NPHC)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#res-safety" aria-expanded="false" aria-controls="res-safety">Safety and Risk Management</button>
+        </h2>
+        <div id="res-safety" class="accordion-collapse collapse" data-bs-parent="#resource-accordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Emergency: call <a href="tel:911">911</a></li>
+              <li><a href="https://hazingprevention.org/" target="_blank" rel="noopener">HazingPrevention.Org</a> - learn the signs and how to report hazing</li>
+              <li><a href="https://stophazing.org/" target="_blank" rel="noopener">StopHazing</a> - research and prevention resources</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#res-wellness" aria-expanded="false" aria-controls="res-wellness">Wellness Support</button>
+        </h2>
+        <div id="res-wellness" class="accordion-collapse collapse" data-bs-parent="#resource-accordion">
+          <div class="accordion-body">
+            <ul>
+              <li><a href="https://988lifeline.org/" target="_blank" rel="noopener">988 Suicide &amp; Crisis Lifeline</a> - call or text <a href="tel:988">988</a> any time</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
   <footer>The Row - MVP</footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
