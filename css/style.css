@@ -1,8 +1,39 @@
-/* Custom colors and spacing on top of Bootstrap */
-body { background: #f5f3ee; }
-.hero { background: #1f3a5f; color: #fff; padding: 4rem 0; }
+/* The Row - custom styles layered on top of Bootstrap 5 */
+:root {
+  --row-navy: #1f3a5f;
+  --row-gold: #e8c766;
+  --row-cream: #f5f3ee;
+  --row-muted: #555;
+}
+
+body { background: var(--row-cream); display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+
+/* Skip link: hidden until a keyboard user tabs to it */
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 2000; background: var(--row-gold); color: #000; padding: .5rem 1rem; font-weight: 600; }
+.skip-link:focus { left: 1rem; top: .5rem; }
+
+/* Clear focus outline on everything you can tab to */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, .accordion-button:focus-visible {
+  outline: 3px solid var(--row-gold);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+.navbar { background: var(--row-navy) !important; }
+.navbar .nav-link.active { color: var(--row-gold) !important; font-weight: 600; }
+
+.hero { background: var(--row-navy); color: #fff; padding: 4rem 0; border-bottom: 4px solid var(--row-gold); }
+.hero h1 { font-size: 3.5rem; font-weight: 700; }
+
 .card { border: 0; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
-footer { padding: 2rem 0; text-align: center; color: #666; }
+.event-card .card, .chapter-card .card { transition: transform .15s ease; }
+.event-card .card:hover, .chapter-card .card:hover { transform: translateY(-3px); }
+
+h1 { color: var(--row-navy); }
+
+footer { padding: 2rem 0; text-align: center; color: var(--row-muted); }
+
 /* Event type badges (dark text colors chosen for contrast) */
 .badge-social { background: #dbe7f5; color: #1f3a5f; }
 .badge-service { background: #dcefe1; color: #1d5130; }
@@ -16,3 +47,26 @@ footer { padding: 2rem 0; text-align: center; color: #666; }
 
 /* Chart.js fills its parent, so the parent sets the height */
 .chart-box { position: relative; height: 280px; }
+
+/* Tablet */
+@media (max-width: 991.98px) {
+  .hero { padding: 3rem 0; }
+  .hero h1 { font-size: 2.75rem; }
+  #map { height: 320px; }
+}
+
+/* Phone */
+@media (max-width: 575.98px) {
+  .hero { padding: 2rem 0; }
+  .hero h1 { font-size: 2.25rem; }
+  .hero .lead { font-size: 1rem; }
+  main.my-5 { margin-top: 2rem !important; margin-bottom: 2rem !important; }
+  #map { height: 260px; }
+  .chart-box { height: 220px; }
+  .filter-btn { flex: 1 1 45%; }
+}
+
+/* Respect users who turn off animations */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

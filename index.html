@@ -8,16 +8,17 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <!-- Navigation bar (same on every page) -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Main navigation">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">The Row</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="nav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="chapters.html">Chapters</a></li>
           <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
           <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
@@ -36,7 +37,7 @@
     </div>
   </header>
 
-  <main class="container my-5">
+  <main id="main" class="container my-5">
     <div class="row g-4">
       <section class="col-lg-4" aria-labelledby="coming-heading">
         <h2 id="coming-heading">Coming Up</h2>
@@ -59,7 +60,9 @@
       </section>
     </div>
   </main>
-  <footer>The Row - MVP</footer>
+  <footer>
+    <p class="mb-0">The Row &middot; Greek Life Super App &middot; Built by Wesley Grant</p>
+  </footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
 </body>
