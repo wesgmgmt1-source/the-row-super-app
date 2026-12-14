@@ -13,20 +13,25 @@ async function loadWeather() {
   }
 }
 
-// Upcoming US holidays (Nager.Date API) for planning events
+// Upcoming US holidays (Nager.Date API) for planning events.
+// Pulls this year and next year so the list still works in December.
 async function loadHolidays() {
   const list = document.querySelector("#holidays");
   if (!list) return;
+  const year = new Date().getFullYear();
   try {
-    const res = await fetch("https://date.nager.at/api/v3/PublicHolidays/2026/US");
-    const data = await res.json();
+    const responses = await Promise.all([year, year + 1].map(y => fetch(`https://date.nager.at/api/v3/PublicHolidays/${y}/US`)));
+    const data = (await Promise.all(responses.map(r => r.json()))).flat();
     const today = new Date().toISOString().slice(0, 10);
-    data.filter(h => h.date >= today).slice(0, 3).forEach(h => {
-      const li = document.createElement("li");
-      li.className = "list-group-item";
-      li.textContent = h.date + " - " + h.name;
-      list.appendChild(li);
-    });
+    const seen = new Set();
+    data.filter(h => h.date >= today && !seen.has(h.date + h.name) && seen.add(h.date + h.name))
+      .slice(0, 4)
+      .forEach(h => {
+        const li = document.createElement("li");
+        li.className = "list-group-item d-flex justify-content-between";
+        li.innerHTML = `<span>${h.localName}</span><span class="text-body-secondary">${formatDate(h.date)}</span>`;
+        list.appendChild(li);
+      });
   } catch (err) {
     list.innerHTML = "<li class='list-group-item'>Holidays unavailable.</li>";
   }
