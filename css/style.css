@@ -24,7 +24,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .navbar .nav-link.active { color: var(--row-gold) !important; font-weight: 600; }
 
 .hero { background: var(--row-navy); color: #fff; padding: 4rem 0; border-bottom: 4px solid var(--row-gold); }
-.hero h1 { font-size: 3.5rem; font-weight: 700; }
+.hero h1 { color: #fff; font-size: 3.5rem; font-weight: 700; }
 
 .card { border: 0; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
 .event-card .card, .chapter-card .card { transition: transform .15s ease; }
