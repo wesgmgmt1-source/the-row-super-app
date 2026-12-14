@@ -39,7 +39,7 @@ function drawHours() {
     type: "bar",
     data: {
       labels: Object.keys(totals),
-      datasets: [{ label: "Service hours", data: Object.values(totals), backgroundColor: "#1f3a5f", borderRadius: 4 }]
+      datasets: [{ label: "Service hours", data: Object.values(totals), backgroundColor: "#1f3a5f", borderRadius: 4, maxBarThickness: 60 }
     },
     options: {
       responsive: true,
