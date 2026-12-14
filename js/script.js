@@ -32,17 +32,43 @@ async function loadHolidays() {
   }
 }
 
-// Build chapter cards from data/chapters.json
+// ---------- Chapters page ----------
+// Build chapter cards from data/chapters.json, then search + council filter hide/show them
 async function loadChapters() {
   const box = document.querySelector("#chapter-list");
   if (!box) return;
-  const res = await fetch("data/chapters.json");
-  const chapters = await res.json();
+  let chapters = [];
+  try {
+    const res = await fetch("data/chapters.json");
+    chapters = await res.json();
+  } catch (err) {
+    box.innerHTML = "<p>Chapters could not be loaded.</p>";
+    return;
+  }
   box.innerHTML = chapters.map(c =>
-    `<div class="col-md-4"><div class="card h-100"><div class="card-body">
-      <h5 class="card-title">${c.name}</h5>
-      <p class="card-text">${c.description}</p></div></div></div>`
+    `<div class="col-sm-6 col-lg-4 chapter-card" data-name="${c.name.toLowerCase()}" data-council="${c.council}">
+      <article class="card h-100 text-center"><div class="card-body">
+        <img src="${c.image}" alt="${c.name} crest with the letters ${c.letters}" class="chapter-crest mb-3" width="96" height="96">
+        <h2 class="h5 card-title">${c.name}</h2>
+        <p class="card-text">${c.description}</p>
+      </div></article></div>`
   ).join("");
+
+  const search = document.querySelector("#chapter-search");
+  const council = document.querySelector("#council-filter");
+  function applyFilters() {
+    const term = search.value.trim().toLowerCase();
+    let count = 0;
+    document.querySelectorAll(".chapter-card").forEach(card => {
+      const match = card.dataset.name.includes(term) && (council.value === "All" || card.dataset.council === council.value);
+      card.classList.toggle("d-none", !match);
+      if (match) count++;
+    });
+    document.querySelector("#chapter-count").textContent = count ? `Showing ${count} of ${chapters.length} chapters.` : "No chapters match that search.";
+  }
+  search.addEventListener("input", applyFilters);
+  council.addEventListener("change", applyFilters);
+  applyFilters();
 }
 
 // ---------- Events page ----------

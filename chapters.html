@@ -29,7 +29,23 @@
 
   <main class="container my-5">
     <h1>Chapters</h1>
-    <p>Learn about each chapter on campus.</p>
+    <p>Every fraternity and sorority on campus. Search by name or filter by council.</p>
+    <form class="row g-2 mb-2" role="search" onsubmit="return false;">
+      <div class="col-sm-7 col-md-5">
+        <label for="chapter-search" class="form-label">Search chapters</label>
+        <input id="chapter-search" type="search" class="form-control" placeholder="e.g. Kappa">
+      </div>
+      <div class="col-sm-5 col-md-4">
+        <label for="council-filter" class="form-label">Council</label>
+        <select id="council-filter" class="form-select">
+          <option value="All">All councils</option>
+          <option value="IFC">IFC (fraternities)</option>
+          <option value="Panhellenic">Panhellenic (sororities)</option>
+          <option value="NPHC">NPHC</option>
+        </select>
+      </div>
+    </form>
+    <p id="chapter-count" class="small text-body-secondary" aria-live="polite"></p>
     <!-- Cards are filled in by script.js from data/chapters.json -->
     <div id="chapter-list" class="row g-4"></div>
   </main>

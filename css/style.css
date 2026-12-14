@@ -7,3 +7,6 @@ footer { padding: 2rem 0; text-align: center; color: #666; }
 .badge-social { background: #dbe7f5; color: #1f3a5f; }
 .badge-service { background: #dcefe1; color: #1d5130; }
 .badge-philanthropy { background: #f6e6c8; color: #6b4a00; }
+
+/* Chapter crest images */
+.chapter-crest { width: 96px; height: 96px; }

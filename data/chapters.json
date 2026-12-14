@@ -1,5 +1,110 @@
 [
-  { "name": "Sample Chapter One", "description": "Placeholder description for the first chapter." },
-  { "name": "Sample Chapter Two", "description": "Placeholder description for the second chapter." },
-  { "name": "Sample Chapter Three", "description": "Placeholder description for the third chapter." }
+  {
+    "name": "Kappa Alpha Order",
+    "letters": "ΚΑ",
+    "type": "Fraternity",
+    "council": "IFC",
+    "founded": 1865,
+    "image": "images/chapters/ka.svg",
+    "description": "Fraternity in the Interfraternity Council (IFC). Founded nationally in 1865."
+  },
+  {
+    "name": "Kappa Sigma",
+    "letters": "ΚΣ",
+    "type": "Fraternity",
+    "council": "IFC",
+    "founded": 1869,
+    "image": "images/chapters/kappa-sigma.svg",
+    "description": "Fraternity in the Interfraternity Council (IFC). Founded nationally in 1869."
+  },
+  {
+    "name": "Lambda Chi Alpha",
+    "letters": "ΛΧΑ",
+    "type": "Fraternity",
+    "council": "IFC",
+    "founded": 1909,
+    "image": "images/chapters/lambda-chi.svg",
+    "description": "Fraternity in the Interfraternity Council (IFC). Founded nationally in 1909."
+  },
+  {
+    "name": "Pi Kappa Alpha",
+    "letters": "ΠΚΑ",
+    "type": "Fraternity",
+    "council": "IFC",
+    "founded": 1868,
+    "image": "images/chapters/pike.svg",
+    "description": "Fraternity in the Interfraternity Council (IFC). Founded nationally in 1868."
+  },
+  {
+    "name": "Sigma Alpha Epsilon",
+    "letters": "ΣΑΕ",
+    "type": "Fraternity",
+    "council": "IFC",
+    "founded": 1856,
+    "image": "images/chapters/sae.svg",
+    "description": "Fraternity in the Interfraternity Council (IFC). Founded nationally in 1856."
+  },
+  {
+    "name": "Chi Omega",
+    "letters": "ΧΩ",
+    "type": "Sorority",
+    "council": "Panhellenic",
+    "founded": 1895,
+    "image": "images/chapters/chi-omega.svg",
+    "description": "Sorority in the Panhellenic Council. Founded nationally in 1895."
+  },
+  {
+    "name": "Kappa Delta",
+    "letters": "ΚΔ",
+    "type": "Sorority",
+    "council": "Panhellenic",
+    "founded": 1897,
+    "image": "images/chapters/kappa-delta.svg",
+    "description": "Sorority in the Panhellenic Council. Founded nationally in 1897."
+  },
+  {
+    "name": "Phi Mu",
+    "letters": "ΦΜ",
+    "type": "Sorority",
+    "council": "Panhellenic",
+    "founded": 1852,
+    "image": "images/chapters/phi-mu.svg",
+    "description": "Sorority in the Panhellenic Council. Founded nationally in 1852."
+  },
+  {
+    "name": "Alpha Kappa Alpha Sorority, Inc.",
+    "letters": "ΑΚΑ",
+    "type": "Sorority",
+    "council": "NPHC",
+    "founded": 1908,
+    "image": "images/chapters/aka.svg",
+    "description": "Sorority in the National Pan-Hellenic Council (NPHC). Founded nationally in 1908."
+  },
+  {
+    "name": "Zeta Phi Beta Sorority, Inc.",
+    "letters": "ΖΦΒ",
+    "type": "Sorority",
+    "council": "NPHC",
+    "founded": 1920,
+    "image": "images/chapters/zeta.svg",
+    "description": "Sorority in the National Pan-Hellenic Council (NPHC). Founded nationally in 1920."
+  },
+  {
+    "name": "Alpha Phi Alpha Fraternity, Inc.",
+    "letters": "ΑΦΑ",
+    "type": "Fraternity",
+    "council": "NPHC",
+    "founded": 1906,
+    "image": "images/chapters/alpha-phi-alpha.svg",
+    "description": "Fraternity in the National Pan-Hellenic Council (NPHC). Founded nationally in 1906."
+  },
+  {
+    "name": "Kappa Alpha Psi Fraternity, Inc.",
+    "letters": "ΚΑΨ",
+    "type": "Fraternity",
+    "council": "NPHC",
+    "founded": 1911,
+    "image": "images/chapters/kappa-alpha-psi.svg",
+    "description": "Fraternity in the National Pan-Hellenic Council (NPHC). Founded nationally in 1911."
+  }
 ]
