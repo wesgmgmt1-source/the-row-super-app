@@ -1,6 +1,8 @@
 [
-  { "id": 1, "title": "Rush Kickoff", "date": "2026-12-01", "type": "Social" },
-  { "id": 2, "title": "Campus Cleanup", "date": "2026-12-05", "type": "Service" },
-  { "id": 3, "title": "Charity Cookout", "date": "2026-12-10", "type": "Philanthropy" },
-  { "id": 4, "title": "Mixer Night", "date": "2026-12-12", "type": "Social" }
+  { "id": 1, "title": "Spring Rush Kickoff", "date": "2027-01-21", "time": "7:00 PM", "type": "Social", "location": "Campus Green", "description": "Meet every chapter in one night. Open to all students." },
+  { "id": 2, "title": "Campus Cleanup", "date": "2027-01-30", "time": "9:00 AM", "type": "Service", "location": "Campus Green", "description": "Pick up trash around campus. Gloves and bags provided." },
+  { "id": 3, "title": "Charity Cookout", "date": "2027-02-06", "time": "12:00 PM", "type": "Philanthropy", "location": "Student Center Lawn", "description": "Plates are $5 and all money goes to the chapter philanthropy." },
+  { "id": 4, "title": "Valentine's Mixer", "date": "2027-02-12", "time": "8:00 PM", "type": "Social", "location": "Student Center", "description": "Inter-chapter mixer. Bring your student ID." },
+  { "id": 5, "title": "Food Bank Shift", "date": "2027-02-20", "time": "10:00 AM", "type": "Service", "location": "Community Food Bank", "description": "Sort and pack food boxes. Counts toward service hours." },
+  { "id": 6, "title": "Greek Week Field Day", "date": "2027-03-27", "time": "1:00 PM", "type": "Philanthropy", "location": "Intramural Fields", "description": "Chapters compete in field games to raise money for charity." }
 ]
